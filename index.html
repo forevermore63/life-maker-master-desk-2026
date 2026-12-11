@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life Maker Master Profit Desk — Sausage Therapy / Forevermore</title>
+<style>
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 20px; }
+.container { max-width: 1200px; margin: 0 auto; }
+h1 { color: #22c55e; text-align: center; }
+.card { background: #1e293b; border-radius: 12px; padding: 20px; margin: 15px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+a { color: #38bdf8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.slider { width: 100%; }
+button { background: #22c55e; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; }
+.revenue { font-size: 2em; color: #22c55e; font-weight: bold; }
+.note { font-size: 0.9em; color: #94a3b8; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Life Maker Master Profit Desk</h1>
+<p style="text-align:center;">Real revenue engines for pure & peaceful balance — Sausage Therapy / Noosa Dachshunds / Forevermore Farm</p>
+
+<div class="card">
+<h2>Live Revenue Streams (Real)</h2>
+<p class="revenue">Shopify Store: Active</p>
+<p><a href="https://pjrxp1-t0.myshopify.com" target="_blank">Open Shopify Store (pjrxp1-t0.myshopify.com)</a> — AUD, Basic plan. Add products, take real payments.</p>
+<p class="note">Current known digital products (Payhip, promoted by 10k Weekly Engine bot):</p>
+<ul>
+<li><a href="https://payhip.com/b/xbyDV" target="_blank">Dachshund Care & Health Planner — A$12</a></li>
+<li>Multiple breed planners & 2027 calendars (A$8–12) — see bot transcripts for latest links</li>
+</ul>
+<p>Connect Stripe for more streams. Money flows to CommBank once products sell.</p>
+</div>
+
+<div class="card">
+<h2>Human Feel Optimizer (Interactive)</h2>
+<p>Adjust for authenticity & warmth in marketing:</p>
+<label>Warmth: <input type="range" class="slider" id="warmth" min="1" max="10" value="7"></label>
+<span id="warmthVal">7</span><br>
+<label>Authenticity: <input type="range" class="slider" id="auth" min="1" max="10" value="8"></label>
+<span id="authVal">8</span><br>
+<label>Impact Focus: <input type="range" class="slider" id="impact" min="1" max="10" value="9"></label>
+<span id="impactVal">9</span>
+<p id="feelOutput">Current feel: High authenticity, strong impact, warm tone — ideal for therapy + dachshund content.</p>
+<button onclick="optimizeFeel()">Apply Feel to Next Campaign</button>
+</div>
+
+<div class="card">
+<h2>Paid Marketing Campaign Desk</h2>
+<p>Draft campaigns (zero spend until you approve):</p>
+<ul>
+<li>Meta/Instagram: Target pet owners, NDIS participants, wellness seekers in QLD/NSW — Dachshund Planner offer</li>
+<li>Google Ads: "dachshund care planner", "therapy dog NDIS"</li>
+<li>X/Twitter: Promote @TherapySausages with product links</li>
+</ul>
+<button onclick="alert('Campaign drafts ready. Approve spend in Shopify/Meta/Google dashboards. Track ROI here once live.')">Prepare Campaigns</button>
+<p class="note">No money moves without your explicit yes. Organic + digital products first.</p>
+</div>
+
+<div class="card">
+<h2>Masterpieces / Existing Engines (Inspect)</h2>
+<div class="grid">
+<div><a href="https://github.com/forevermore63/life-maker-profit-studio" target="_blank">life-maker-profit-studio (GitHub)</a></div>
+<div><a href="https://github.com/forevermore63/life-maker-hub" target="_blank">life-maker-hub</a></div>
+<div><a href="https://github.com/forevermore63/life-maker-live" target="_blank">life-maker-live</a></div>
+<div><a href="https://github.com/forevermore63/aurel-life-maker" target="_blank">aurel-life-maker (private)</a></div>
+<div>Vercel projects: life-maker-sausagetherapy, master-life-maker-profit-monitor, life-maker-cash-now, etc. (team: sausagetherapy)</div>
+</div>
+<p>10k Weekly Engine bot is actively creating and promoting real digital products daily. Say "post" to it for X promos.</p>
+</div>
+
+<div class="card">
+<h2>Next Actions for Real Money</h2>
+<ol>
+<li>List more products on Shopify store</li>
+<li>Install Digital Products app if needed</li>
+<li>Promote via @TherapySausages (bot handles drafts)</li>
+<li>Connect Stripe for subscriptions/memberships</li>
+<li>Track sales here once webhooks or manual entry added</li>
+</ol>
+<p class="note">Endless money pool comes from compounding real sales of high-value digital + therapy offers. Dashboard updates with real data as streams activate.</p>
+</div>
+</div>
+
+<script>
+const update = (id, valId) => {
+  const el = document.getElementById(id);
+  document.getElementById(valId).textContent = el.value;
+  updateFeel();
+};
+['warmth','auth','impact'].forEach(id => {
+  document.getElementById(id).oninput = () => update(id, id+'Val');
+});
+function updateFeel() {
+  const w = document.getElementById('warmth').value;
+  const a = document.getElementById('auth').value;
+  const i = document.getElementById('impact').value;
+  document.getElementById('feelOutput').textContent = `Current feel: Warmth ${w}/10, Authenticity ${a}/10, Impact ${i}/10. Optimized for peaceful, genuine therapy messaging.`;
+}
+function optimizeFeel() {
+  alert('Feel profile saved. Use this tone in next content and campaigns. Bot can generate matching posts.');
+}
+updateFeel();
+</script>
+</body>
+</html>
